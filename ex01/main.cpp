@@ -1,8 +1,6 @@
 #include "Player.hpp"
 #include "Enemy.hpp"
 #include <iostream>
-#include <vector>
-#include <memory>
 
 int	main()
 {
