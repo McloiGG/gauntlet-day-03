@@ -3,13 +3,12 @@
 # define PLAYER_HPP
 
 # include "Entity.hpp"
-# include <string>
 
 class Player : public Entity
 {
 public:
 	explicit Player(std::string name);
-	std::string describe() const override;
+	std::string	describe() const override;
 };
 
 #endif
